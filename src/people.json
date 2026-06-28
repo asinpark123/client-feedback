@@ -1,0 +1,400 @@
+[
+	{
+		"id": 1,
+		"team": "Directors",
+		"list": [
+			{
+				"id": 1,
+				"name": "Juedie",
+				"duty": "Executive Director",
+				"photo": "./img/staff/Juedie_1.jpg",
+				"hover": "./img/staff/Juedie_2.jpg",
+				"region": ""
+			},
+			{
+				"id": 2,
+				"name": "Craig",
+				"duty": "Director",
+				"photo": "./img/staff/Craig_1.jpg?v=1",
+				"hover": "./img/staff/Craig_2.jpg?v=2",
+				"region": ""
+			},
+			{
+				"id": 3,
+				"name": "Dan",
+				"duty": "Managing Director",
+				"photo": "./img/staff/Dan_1_fire.jpeg",
+				"hover": "./img/staff/Dan_2_fire.jpeg",
+				"region": ""
+			},
+			{
+				"id": 6,
+				"name": "Janene",
+				"duty": "Director",
+				"photo": "./img/staff/Janene_1.jpg",
+				"old-photo": "./img/staff/Janene_2.jpg",
+				"hover": "./img/staff/Janene_2.jpg",
+				"region": ""
+			}
+		]
+	},
+	{
+		"id": 2,
+		"team": "Management",
+		"list": [
+			{
+				"id": 1,
+				"name": "Dan",
+				"duty": "Managing Director",
+				"photo": "./img/staff/Dan_1_fire.jpeg",
+				"hover": "./img/staff/Dan_2_fire.jpeg",
+				"region": ""
+			},
+			{
+				"id": 4,
+				"name": "Steven",
+				"duty": "Commercial Manager",
+				"photo": "./img/staff/steven_1_fire.jpeg",
+				"hover": "./img/staff/steven_2_fire.jpeg",
+				"region": ""
+			},
+			{
+				"id": 5,
+				"name": "Lance",
+				"duty": "Business Development Manager",
+				"photo": "./img/staff/lance.jpg",
+				"old-photo": "./img/staff/Lance_1.jpg?v=1",
+				"hover": "./img/staff/Lance_2.jpg?v=2",
+				"region": ""
+			},
+			{
+				"id": 6,
+				"name": "Janene",
+				"duty": "Financial Controller",
+				"photo": "./img/staff/Janene_1.jpg",
+				"old-photo": "./img/staff/Janene_2.jpg",
+				"hover": "./img/staff/Janene_2.jpg",
+				"region": ""
+			},
+			{
+				"id": 7,
+				"name": "Tomo",
+				"duty": "Wellington Regional Manager",
+				"photo": "./img/staff/tomo_1.jpg",
+				"old-photo": "./img/staff/tomo_1.jpg",
+				"hover": "./img/staff/tomo_2.jpg",
+				"region": ""
+			}
+		]
+	},
+	{
+		"id": 2,
+		"team": "Technical",
+		"list": [
+			{
+				"id": 1,
+				"name": "Karlos",
+				"duty": "Technical Manager",
+				"photo": "./img/staff/karlos.jpg",
+				"old-photo": "./img/staff/unknown_man.jpg",
+				"region": ""
+			},
+			{
+				"id": 2,
+				"name": "Ben",
+				"duty": "Procurement Manager",
+				"photo": "./img/staff/ben.jpg",
+				"old-photo": "./img/staff/unknown_man.jpg",
+				"region": ""
+			},
+			{
+				"id": 3,
+				"name": "Fe",
+				"duty": "Compliance Admin",
+				"photo": "./img/staff/fe.jpg",
+				"region": ""
+			},
+			{
+				"id": 3,
+				"name": "Phil",
+				"duty": "Technical Advisor",
+				"photo": "./img/staff/phil.jpg",
+				"old-photo": "./img/staff/phil.jpg",
+				"region": ""
+			},
+			{
+				"id": 4,
+				"name": "Deane",
+				"duty": "Technical Advisor",
+				"photo": "./img/staff/deane.jpg?v=1",
+				"old-photo": "./img/staff/deane_1.jpg?v=1",
+				"hover": "./img/staff/Deane_2.jpg",
+				"region": ""
+			},
+			{
+				"id": 5,
+				"name": "Errol",
+				"duty": "Technical Advisor",
+				"photo": "./img/staff/errol_new.jpg",
+				"old-photo": "./img/staff/unknown_man.jpg",
+				"region": ""
+			},
+			{
+				"id": 6,
+				"name": "Renz",
+				"duty": "Technical Support",
+				"photo": "./img/staff/renz.jpg",
+				"old-photo": "./img/staff/renz.jpg",
+				"hover": "./img/staff/renz.jpg",
+				"region": ""
+			}
+		]
+	},
+	{
+		"id": 3,
+		"team": "Operations",
+		"list": [
+			{
+				"id": 1,
+				"name": "Tom",
+				"duty": "Operations Manager",
+				"photo": "./img/staff/tom.jpg",
+				"old-photo": "./img/staff/TomR_1.jpg",
+				"hover": "./img/staff/TomR_2.jpg",
+				"region": ""
+			},
+			{
+				"id": 7,
+				"name": "Gabriel",
+				"duty": "Assistant Operations Manager",
+				"photo": "./img/staff/gabriel.jpg",
+				"old-photo": "./img/staff/Gabriel_1.jpg",
+				"hover": "./img/staff/Gabriel_2.jpg",
+				"region": ""
+			},
+			{
+				"id": 8,
+				"name": "Howlin",
+				"duty": "Senior Project Manager",
+				"photo": "./img/staff/howlin.jpg",
+				"old-photo": "./img/staff/howlin_1.jpg",
+				"hover": "./img/staff/howlin_2.jpg",
+				"region": ""
+			},
+			{
+				"id": 2,
+				"name": "Ariel",
+				"duty": "Project Supervisor",
+				"photo": "./img/staff/ariel.jpg",
+				"old-photo": "./img/staff/unknown_man.jpg",
+				"region": ""
+			},
+			{
+				"id": 3,
+				"name": "Baice",
+				"duty": "Project Supervisor",
+				"photo": "./img/staff/baice.jpg",
+				"old-photo": "./img/staff/baice_1.jpg",
+				"hover": "./img/staff/Baice_2.jpg",
+				"region": ""
+			},
+			{
+				"id": 12,
+				"name": "Denis",
+				"duty": "Project Supervisor",
+				"photo": "./img/staff/denis.jpg",
+				"old-photo": "./img/staff/denis.jpg",
+				"region": ""
+			},
+
+			{
+				"id": 9,
+				"name": "Julito",
+				"duty": "Project Supervisor",
+				"photo": "./img/staff/julito.jpg",
+				"old-photo": "./img/staff/julito.jpg",
+				"hover": "./img/staff/julito.jpg",
+				"region": ""
+			},
+			{
+				"id": 11,
+				"name": "Marcelo",
+				"duty": "Project Supervisor",
+				"photo": "./img/staff/marcelo.jpg",
+				"old-photo": "./img/staff/marcelo.jpg",
+				"region": ""
+			},
+			{
+				"id": 13,
+				"name": "Larissa",
+				"duty": "H&S coordinator",
+				"photo": "./img/staff/larissa.jpg",
+				"old-photo": "./img/staff/unknown_woman.jpg",
+				"region": ""
+			},
+			{
+				"id": 14,
+				"name": "Pamela",
+				"duty": "H&S coordinator",
+				"photo": "./img/staff/pamela.jpg",
+				"old-photo": "./img/staff/unknown_woman.jpg",
+				"region": ""
+			},
+			{
+				"id": 15,
+				"name": "Daniel",
+				"duty": "Warehouse Assistant",
+				"photo": "./img/staff/daniel.jpg",
+				"old-photo": "./img/staff/daniel.jpg",
+				"region": ""
+			}
+		]
+	},
+	{
+		"id": 4,
+		"team": "Estimating and Quantity Surveying",
+		"list": [
+
+			{
+				"id": 1,
+				"name": "Catherine",
+				"duty": "Quantity Survey Manager",
+				"photo": "./img/staff/catherine.jpg",
+				"old-photo": "./img/staff/unknown_man.jpg",
+				"region": ""
+			},
+			{
+				"id": 2,
+				"name": "Evelyn",
+				"duty": "Quantity Surveyor",
+				"photo": "./img/staff/evelyn.jpg",
+				"region": ""
+			},
+			{
+				"id": 3,
+				"name": "Felipe",
+				"duty": "Quantity Surveyor",
+				"photo": "./img/staff/felipe.jpg",
+				"old-photo": "./img/staff/unknown_man.jpg",
+				"region": ""
+			},
+			{
+				"id": 4,
+				"name": "Fernanda",
+				"duty": "Quantity Surveyor",
+				"photo": "./img/staff/Fernanda.jpg",
+				"old-photo": "./img/staff/Fernanda.jpg",
+				"hover": "./img/staff/Fernanda.jpg",
+				"region": ""
+			},
+			{
+				"id": 5,
+				"name": "Giulia",
+				"duty": "Quantity Surveyor",
+				"photo": "./img/staff/giulia.jpg",
+				"old-photo": "./img/staff/giulia.jpg",
+				"hover": "./img/staff/giulia.jpg",
+				"region": ""
+			},
+			{
+				"id": 6,
+				"name": "Jerome",
+				"duty": "Quantity Surveyor",
+				"photo": "./img/staff/jerome.jpg",
+				"old-photo": "./img/staff/jerome.jpg",
+				"hover": "./img/staff/jerome.jpg",
+				"region": ""
+			},
+			{
+				"id": 7,
+				"name": "Jerwin",
+				"duty": "Quantity Surveyor",
+				"photo": "./img/staff/jerwin.jpg",
+				"old-photo": "./img/staff/jerwin.jpg",
+				"hover": "./img/staff/jerwin.jpg",
+				"region": ""
+			},
+			{
+				"id": 8,
+				"name": "Juzer",
+				"duty": "Quantity Surveyor",
+				"photo": "./img/staff/juzer.jpg",
+				"old-photo": "./img/staff/juzer_1.jpg",
+				"hover": "./img/staff/juzer_2.jpg",
+				"region": ""
+			},
+			{
+				"id": 9,
+				"name": "Nathaniel",
+				"duty": "Quantity Surveyor",
+				"photo": "./img/staff/nathaniel.jpg",
+				"old-photo": "./img/staff/nathaniel.jpg",
+				"hover": "./img/staff/nathaniel.jpg",
+				"region": ""
+			},
+			{
+				"id": 10,
+				"name": "Renzo",
+				"duty": "Quantity Surveyor",
+				"photo": "./img/staff/renzo.jpg",
+				"old-photo": "./img/staff/renzo.jpg",
+				"hover": "./img/staff/renzo.jpg",
+				"region": ""
+			},
+			{
+				"id": 11,
+				"name": "Sting",
+				"duty": "Quantity Surveyor",
+				"photo": "./img/staff/Sting.jpg",
+				"region": ""
+			},
+			{
+				"id": 11,
+				"name": "Thais",
+				"duty": "Quantity Surveyor",
+				"photo": "./img/staff/thais.jpg",
+				"region": ""
+			}
+		]
+	},
+	{
+		"id": 5,
+		"team": "Administration",
+		"list": [
+			{
+				"id": 1,
+				"name": "Lenise",
+				"duty": "Assistant Accountant",
+				"photo": "./img/staff/lenise.jpg",
+				"old-photo": "./img/staff/Lenise_1.jpg",
+				"hover": "./img/staff/Lenise_2.jpg",
+				"region": ""
+			},
+			{
+				"id": 2,
+				"name": "Shela",
+				"duty": "Accounts Receivable Specialist",
+				"photo": "./img/staff/shela.jpg",
+				"old-photo": "./img/staff/shela.jpg",
+				"hover": "./img/staff/shela.jpg",
+				"region": ""
+			},
+			{
+				"name": "Rafaela",
+				"duty": "Project Administrator - Wellington",
+				"photo": "./img/staff/rafaela.jpg",
+				"hover": "./img/staff/rafaela.jpg",
+				"region": ""
+			},
+			{
+				"id": 4,
+				"name": "Ruby",
+				"duty": "Project Administrator",
+				"photo": "./img/staff/ruby.jpg",
+				"old-photo": "./img/staff/Ruby_1.jpg",
+				"hover": "./img/staff/Ruby_2.jpg",
+				"region": ""
+			}
+		]
+	}
+]
